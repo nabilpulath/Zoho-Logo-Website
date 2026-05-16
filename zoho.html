@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            width: 100vw;
+            height: 100vh;
+            background-color: rgb(239, 236, 236);
+
+        }
+        body{
+            margin: 0;
+            background-color: rgb(205, 200, 200);
+        }
+        .box{
+            width: 20vw;
+            height: 40vh;
+            border-radius: 40px;
+            font-size: 250px;
+            font-weight: bolder;
+            align-items: center;
+            justify-content: center;
+            color: rgb(255, 255, 255);
+            display: flex;
+            transition: all 0.5s ease-in-out;
+        }
+        .sub1{
+            background-color: red;
+            position: absolute;
+            top: 30vh;
+            left: 4vw;
+            
+
+        }
+        .sub2{
+            background-color: blue;
+            position: absolute;
+            top: 30vh;
+            left: 28vw;
+            
+
+        }
+        .sub3{
+            background-color: yellow;
+            position: absolute;
+            top: 30vh;
+            right: 28vw;
+            
+
+        }
+        .sub4{
+            background-color: green;
+            position: absolute;
+            top: 30vh;
+            right: 4vw;
+            
+
+        }
+        .sub5 img{
+            width: 300px;
+            height: 200px;
+            position: absolute;
+            top: 4vh;
+            
+            
+            
+            
+        }
+        .main2{
+            width: 100vw;
+            height: 100vh;
+            background-color: aliceblue;
+        }
+        .sub5{
+            position: fixed;
+        }
+        .main:hover .sub1{
+            background-color: white;
+            border: 5px solid red;
+            color: red;
+            transform: rotate(-10deg);
+            left: 8vw;
+
+        }
+        .main:hover .sub2{
+            background-color: white;
+            border: 5px solid rgb(30, 0, 255);
+            color: rgb(47, 0, 255);
+            transform: rotate(10deg);
+        }
+        .main:hover .sub3{
+            background-color: white;
+            border: 5px solid rgb(255, 251, 0);
+            color: rgb(212, 255, 0);
+            transform: rotate(-10deg);
+            right: 32vw;
+        }
+        .main:hover .sub4{
+            background-color: white;
+            border: 5px solid rgb(0, 255, 13);
+            color: rgb(0, 255, 102);
+            transform: rotate(10deg);
+            right: 12vw;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box sub1">
+            Z
+
+        </div>
+        <div class="box sub2">
+            O
+            
+        </div>
+        <div class="box sub3">
+            H
+            
+        </div>
+        <div class="box sub4">
+            O
+            
+        </div>
+        <div class="box sub5">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.r40R5hLvEyRbtwIopUrD0wHaHa?pid=Api&P=0&h=180">
+        
+            
+            
+
+
+    </div>
+    </div>
+    <div class="main2">
+
+    </div>
+    
+</body>
+</html>
